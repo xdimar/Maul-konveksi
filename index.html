@@ -1,1 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Konveksi Dimar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">EXCAPIST</div>
+    <button class="hamburger" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="nav-links">
+      <a href="#home" class="nav-btn">Beranda</a>
+      <a href="#layanan" class="nav-btn">Layanan</a>
+      <a href="#portofolio" class="nav-btn">Portofolio</a>
+      <a href="#kontak" class="nav-btn">Kontak</a>
+    </div>
+  </nav>
 
+  <header id="home" class="header-slider">
+    <div class="slider">
+      <button class="slider-btn slider-btn-left">&#10094;</button>
+      <div class="slides">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80" alt="Konveksi 1" />
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80" alt="Konveksi 2" />
+        <img src="https://images.unsplash.com/photo-1465101178521-c1a9136a3b41?auto=format&fit=crop&w=800&q=80" alt="Konveksi 3" />
+      </div>
+      <button class="slider-btn slider-btn-right">&#10095;</button>
+      <div class="slider-caption">
+        <h1>Solusi Konveksi Terpercaya</h1>
+        <p>Custom Apparel & Merchandise untuk Bisnis, Komunitas, dan Event Anda!</p>
+        <button id="toggleDark">🌙 Dark Mode</button>
+      </div>
+      <div class="slider-dots"></div>
+    </div>
+  </header>
+
+  <section id="layanan">
+    <h2>Layanan Kami</h2>
+    <div class="layanan-list">
+      <div class="layanan">
+        <h3>Kaos & Polo</h3>
+        <p>Produksi kaos, polo shirt, dan seragam dengan bahan berkualitas dan sablon terbaik.</p>
+      </div>
+      <div class="layanan">
+        <h3>Jaket & Hoodie</h3>
+        <p>Jaket bomber, varsity, hoodie custom untuk komunitas, kantor, dan promosi.</p>
+      </div>
+      <div class="layanan">
+        <h3>Tas & Merchandise</h3>
+        <p>Tas, totebag, topi, dan berbagai merchandise custom sesuai kebutuhan Anda.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portofolio">
+    <h2>Portofolio</h2>
+    <div class="project-list">
+      <div class="project">
+        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=400&q=80" alt="Project 1"/>
+        <h4>Seragam Komunitas</h4>
+      </div>
+      <div class="project">
+        <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Project 2"/>
+        <h4>Jaket Kantor</h4>
+      </div>
+      <div class="project">
+        <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Project 3"/>
+        <h4>Tas Promosi</h4>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak Kami</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Nama" required />
+      <input type="email" placeholder="Email" required />
+      <textarea placeholder="Pesan" required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2024 Konveksi Dimar. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
